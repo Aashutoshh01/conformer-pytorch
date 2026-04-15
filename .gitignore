@@ -1,0 +1,14 @@
+# Ignore train logs
+train.log
+train1.log
+
+# Ignore Miscellaneous folder
+Miscellaneous/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Data
+data/
